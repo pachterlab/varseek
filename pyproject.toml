@@ -45,6 +45,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+mcp = [
+    "mcp>=1.2",
+]
 dev = [
     "pytest>=7.0.0",
     "black[jupyter]>=22.0.0",
@@ -86,3 +89,4 @@ varseek = ["*.txt", "*.md", "*.csv", "cpp/*.cpp"]  # Ensure additional files lik
 [project.scripts]
 vk = "varseek.main:main"  # This replaces the console_scripts entry
 varseek = "varseek.main:main"
+varseek-mcp = "varseek.mcp_server:main"
