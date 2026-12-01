@@ -158,3 +158,5 @@ data/
 **/pytest_output/
 tests/kb_files/
 tmp/
+manuscript/
+varseek-examples
